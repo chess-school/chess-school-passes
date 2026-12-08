@@ -1,0 +1,21 @@
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# H2 (baza plikowa)
+*.mv.db
+*.trace.db
+
+# System
+.DS_Store
+Thumbs.db
+
+# Konfiguracja lokalna i sekrety
+.env
+application-local.properties

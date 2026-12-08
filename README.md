@@ -117,7 +117,7 @@ Kilka decyzji projektowych:
 Wymagania: Java 21. Maven nie jest potrzebny, bo projekt zawiera wrapper.
 
 ```bash
-git clone https://github.com/NikitaSemenukha/chess-school-passes.git
+git clone https://github.com/chess-school/chess-school-passes.git
 cd chess-school-passes
 ./mvnw spring-boot:run
 ```
